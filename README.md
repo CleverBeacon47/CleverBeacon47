@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi all, I'm CleverBeacon47
 
-<!--
-**CleverBeacon47/CleverBeacon47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist. One more refactor.
 
-Here are some ideas to get you started:
+- Enjoys CTFs and notebooks
+- Weekends are for side projects and long walks
+- 🌱 Learning Swedish and Arabic
+- 🔭 Currently building a browser extension
+- 💬 Ask me about developer tooling
+- 📍 Based in Ljubljana Slovenia
+- R, C++, Kotlin, Rust & WebAssembly, Python & PyTorch, TypeScript & React, Python, Go & Rust
+- Swedish & Slovak speaker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Feel free to reach out if something here resonates._
